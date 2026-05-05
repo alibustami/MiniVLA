@@ -1,0 +1,10 @@
+nova_carter:
+  sensors_relative_path: "chassis_link/sensors"
+  requested_camera: "hawk" # owl or hawk
+    # - "front_owl"
+    # - "left_owl"
+    # - "back_owl"
+    # - "right_owl"
+  requested_lidar: "XT_32/PandarXT_32_10hz"
+  requested_imu: "chassis_imu/Imu_Sensor"
+

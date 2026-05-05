@@ -1,0 +1,16 @@
+{
+    "name": "Python: Current File",
+    "type": "python",
+    "request": "launch",
+    "program": "${file}",
+    "console": "integratedTerminal",
+    "env": {
+        "EXP_PATH": "${workspaceFolder}/apps",
+        "RESOURCE_NAME": "IsaacSim"
+    },
+    "python": "${workspaceFolder}/kit/python/bin/python3",
+    "envFile": "${workspaceFolder}/.vscode/.standalone_examples.env",
+    "preLaunchTask": "setup_python_env",
+    "args": ["--/persistent/isaac/asset_root/default=\"omniverse://my_server\""],
+    "justMyCode": true
+}
