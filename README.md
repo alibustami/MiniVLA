@@ -222,6 +222,10 @@ Publication-quality assets are in `assets/`:
 
 ---
 
+## Related research
+
+NavWitness is a follow-up evaluation project on three decisions that endpoint scores can miss. It tests which destinations remain reachable, which object a reference selects, and whether a cancelled goal draws the robot back after a verified switch. [Paper and demonstrations](https://alibustami.github.io/navwitness/) · [Scorer](https://github.com/alibustami/navwitness) · [Numerical evidence](https://huggingface.co/datasets/alibustami/navwitness)
+
 ## Citation
 
 ```bibtex
